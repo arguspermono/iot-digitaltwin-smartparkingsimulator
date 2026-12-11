@@ -34,3 +34,10 @@
 # OS
 .DS_Store
 Thumbs.db
+
+# Local backups, archives & temporary screenshots
+[Bb]ackup/
+[Bb]ackups/
+*.zip
+Assets/Screenshots/
+Assets/Screenshots.meta
